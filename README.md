@@ -51,27 +51,6 @@
 
 Full Stack Web Developer from **Marib, Yemen** 🇾🇪 building fast, secure, and scalable web applications. I work mostly with **Laravel** on the backend and **React + Inertia.js** on the frontend, and I care deeply about clean architecture and developer experience.
 
-```text
-eyad@nixos ~ ❯ neofetch
-  \\  \\ //
- ==\\__\\/ //
-   //   \\//
- ==//     //==
-   //\___//
-  // /\  \\
- //  //\  \\
-
-eyad@nixos
-----------
-OS       : NixOS
-WM       : GNOME
-Shell    : zsh
-Stack    : Laravel + React + Inertia.js
-AI       : OpenAI + Claude
-Location : Marib, Yemen 🇾🇪
-Status   : Available for work · Open source mindset
-```
-
 - 🧱 Strong with **Laravel + Livewire + Filament**
 - ⚛️ Frontend with **React + Inertia.js + Tailwind CSS**
 - 🗄️ Comfortable with **PostgreSQL**, **MySQL**, and **Redis**
@@ -104,34 +83,6 @@ Status   : Available for work · Open source mindset
   <img src="https://img.shields.io/badge/MySQL-fe8019?style=flat-square&labelColor=282828" alt="MySQL" />
   <img src="https://img.shields.io/badge/NixOS-d3869b?style=flat-square&labelColor=282828" alt="NixOS" />
 </p>
-
----
-
-## ❯ Selected work
-
-### 🧠 LAM Learning Platform
-
-> An AI-assisted, gamified platform for learning Laravel in Arabic — interactive missions, progress tracking, and a story-driven path for Arabic-speaking developers.
-
-`Laravel` · `React` · `Inertia.js` · `Tailwind CSS`
-
-[**View project →**](https://lam.eyadcs.dev)
-
-### 🛡️ AuthCore — Laravel Auth Starter Kit
-
-> A production-ready authentication starter kit with Inertia + React, social login, role-based access control, passwordless magic links, and a full admin panel.
-
-`Laravel` · `React` · `Inertia.js` · `Tailwind CSS`
-
-[**View on GitHub →**](https://github.com/eyadcsdev/AuthCore)
-
-### 🎓 Graduation Project Management System
-
-> A unified platform for managing graduation projects between students, supervisors, and academic departments at Saba Region University.
-
-`Laravel` · `React` · `Inertia.js` · `PostgreSQL`
-
-[**View all projects →**](https://eyadcs.dev/projects)
 
 ---
 
